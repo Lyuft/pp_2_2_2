@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:th="http://www.thymeleaf.org"
+      lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Car Table</title>
+</head>
+<body>
+
+<table border="5">
+    <thead>
+    <tr>
+        <th>Brand</th>
+        <th>Country</th>
+        <th>Power</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="car : ${cars}">
+        <td th:text="${car.carBrand}"></td>
+        <td th:text="${car.madeCountry}"></td>
+        <td th:text="${car.power}"></td>
+    </tr>
+    </tbody>
+</table>
+
+</body>
+</html>
