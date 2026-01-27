@@ -1,5 +1,6 @@
 package web.model;
 
+
 public class Car {
     private String carBrand;
     private String madeCountry;
@@ -9,8 +10,8 @@ public class Car {
 
     }
 
-    public Car(String carName, String madeCountry, int power) {
-        this.carBrand = carName;
+    public Car(String carBrand, String madeCountry, int power) {
+        this.carBrand = carBrand;
         this.madeCountry = madeCountry;
         this.power = power;
     }
@@ -39,12 +40,4 @@ public class Car {
         this.power = power;
     }
 
-    @Override
-    public String toString() {
-        return "Car{" +
-                "carName='" + carBrand + '\'' +
-                ", power=" + power +
-                ", madeCountry='" + madeCountry + '\'' +
-                '}';
-    }
 }

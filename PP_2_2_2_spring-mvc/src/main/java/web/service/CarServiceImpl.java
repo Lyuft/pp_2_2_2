@@ -1,21 +1,23 @@
 package web.service;
 
 import org.springframework.stereotype.Service;
+import web.data.CarData;
 import web.model.Car;
 
-import java.util.ArrayList;
 import java.util.List;
 
 @Service
 public class CarServiceImpl implements CarService{
+
+    private final CarData carData;
+
+    public CarServiceImpl(CarData carData) {
+        this.carData = carData;
+    }
+
     @Override
     public List<Car> printNumberOfCars(String numberOfCars) {
-        List<Car> carList = new ArrayList<>();
-        carList.add(new Car("Toyota","Japan", 175));
-        carList.add(new Car("Haval","China", 147));
-        carList.add(new Car("BMW","German", 376));
-        carList.add(new Car("Audi","German", 260));
-        carList.add(new Car("Ford","USA", 85));
+        List<Car> carList = carData.listOfCars();
 
         int limit;
 
